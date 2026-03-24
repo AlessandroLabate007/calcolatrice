@@ -1,6 +1,6 @@
 #include "operazioni.h"
 
-int Somma(int a, int b) {
+int somma(int a, int b) {
     return a + b;
 }
 
